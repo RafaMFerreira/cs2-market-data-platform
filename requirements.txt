@@ -1,0 +1,19 @@
+# Ingestão / streaming
+kafka-python
+python-dotenv
+requests
+kagglehub
+google-search-results
+
+# Base de dados
+sqlalchemy
+psycopg2-binary
+
+# Processamento / forecasting
+pandas
+numpy
+scikit-learn
+
+# Dashboard
+streamlit
+plotly
