@@ -125,3 +125,10 @@ Trends vs mercado), ver `docs/README_terminal_steps.md`.
 O `docker-compose.yml` e o `app.py` usam credenciais fixas do Postgres
 (`cs2user` / `cs2pass`) válidas apenas para o ambiente Docker local — não
 usar estes valores em produção.
+
+## Autoria
+
+João Duarte
+[Mª Eduarda Ferreira](https://github.com/Eduarda-Ferreiraa) 
+[Rafael Ferreira](https://github.com/RafaMFerreira)
+Simão Costa
